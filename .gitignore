@@ -1,0 +1,32 @@
+# Build output
+build/
+
+# Qt Creator / qmake user files
+*.pro.user
+*.pro.user.*
+
+# qmake / make generated
+Makefile
+.qmake.stash
+*.qmake.stash
+
+# Generated Qt files (when built in source tree)
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# Object / binary files
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+unixSockApp
+
+# Debug / temp
+*.log
+*.tmp
